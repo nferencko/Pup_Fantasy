@@ -134,3 +134,18 @@
 **Found:** No: FantasyPros, Draft Sharks and ESPN don't allow browser (CORS) requests, and the blend lives in Python. The GitHub job is blocked by the sources.
 **Done (option 2, chosen by the user):** `update_scheduled.bat` now commits and pushes `data/data.js` after a successful 9 AM local update; the GitHub workflow's schedule was removed (manual-only). CLAUDE.md updated.
 **Open:** The PC must be on at 9 AM (or on later; StartWhenAvailable) and git must be able to push without a prompt.
+
+## 2026-11-29
+**Request:** Update the Moonshot (dispatch app) card in the portfolio repo: new description and a written reflection.
+**Done:** In `portfolio-clone/Nic-s-Programming-Projects/index.html`, replaced the old "wireframes only, no working code yet" description with one for the working prototype (dispatch console, responder app, supervisor dashboard, voice calls, push notifications, security, demo data only). Changed the tags to TypeScript, React, Vite, Node.js, SQLite, WebRTC and Claude Code. Wrote a first-person reflection draft in place of the placeholder. Committed and pushed to the portfolio repo's `main` (commit c29405e) after the user approved.
+**Open:** The reflection is a draft in the user's voice; they may still want to edit it.
+
+## 2026-12-06
+**Request:** Update the Moonshot card to say it is now an app: tested on desktop running in its own window, not tested on a phone (needs trusted certificates). Add the user's screenshot of the sign-in screen to the portfolio.
+**Done:** In the portfolio repo, the card description now says it is an installable app, tested on the computer in its own app window, and not yet tested on a phone. Added the screenshot as `images/moonshot-sign-in.png`, shown under the description with a caption (new `.shot` CSS). Updated the testing sentences in the reflection to match. Committed and pushed to `main` (commit 970b810).
+**Follow-up:** Added a "Tested so far" section and the screenshot (`docs/sign-in-screen.png`) to the Moonshot repo README; pushed to `main` (commit 99f1b1e).
+
+## 2026-12-06 (later)
+**Request:** Fix the footer link on the portfolio.
+**Done:** The footer "GitHub profile" link pointed to the `github.com/YOUR-USERNAME` placeholder; changed it to `github.com/nferencko` and pushed to the portfolio repo's `main`.
+**Open:** The page's `<title>` still says "Theme preview".
