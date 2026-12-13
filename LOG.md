@@ -153,3 +153,8 @@
 ## 2026-12-12
 **Request:** Add a button on the portfolio's Moonshot card linking to the demo video (https://github.com/nferencko/Moonshot_Project/blob/main/demo/moonshot-demo.mp4).
 **Done:** Added a "Watch demo video" button before "View source" on the Moonshot card (the video is in the repo's `demo/` folder, already pushed). Committed and pushed to the portfolio repo's `main`.
+
+## 2026-12-13
+**Request:** Add a new card at the end of the portfolio titled "Extra Labor 1, Poker" for https://github.com/nferencko/Poker, in the same format as the other cards.
+**Done:** Added the card (description from the Poker README: Texas Hold'em and Five Card Draw, Vegas no-limit rules, single player vs AI or multiplayer by game code, turn timer, sounds, voice chat, 400-game simulation tests), tags, "Play it live" (Render) and "View source" buttons, project link, and a first-person reflection draft. Changed the intro from "five of them" to "six of them". Pushed to the portfolio repo's `main`.
+**Open:** The reflection is a draft written from the repo history; the user should edit the parts about motivation and what was hard.
