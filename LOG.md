@@ -149,3 +149,7 @@
 **Request:** Fix the footer link on the portfolio.
 **Done:** The footer "GitHub profile" link pointed to the `github.com/YOUR-USERNAME` placeholder; changed it to `github.com/nferencko` and pushed to the portfolio repo's `main`.
 **Open:** The page's `<title>` still says "Theme preview".
+
+## 2026-12-12
+**Request:** Add a button on the portfolio's Moonshot card linking to the demo video (https://github.com/nferencko/Moonshot_Project/blob/main/demo/moonshot-demo.mp4).
+**Done:** Added a "Watch demo video" button before "View source" on the Moonshot card (the video is in the repo's `demo/` folder, already pushed). Committed and pushed to the portfolio repo's `main`.
